@@ -12,10 +12,12 @@ The global variable g:PROMPT will be used as the prompt string.
 
 Install from https://github.com/krischik/vim-shell using dein (https://github.com/Shougo/dein.vim) or similar:
 
+{{code|lang=vim|
 call dein#begin('$HOME/vimfiles/bundles')
 call dein#add('krischik/vim-shell')
 call dein#end()
 call dein#install()
+}}
 
 == References ==
 
@@ -36,3 +38,7 @@ call dein#install()
 |}
 
 ==Comments==
+
+/* vim: set textwidth=0 wrap tabstop=8 shiftwidth=4 softtabstop=4 noexpandtab : */
+/* vim: set filetype=mediawiki fileencoding=utf8 fileformat=unix foldmethod=marker : */
+/* vim: set nospell spelllang=en_gb : */
